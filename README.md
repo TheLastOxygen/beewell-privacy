@@ -1,5 +1,3 @@
-Ecco il testo ripulito dal codice HTML, formattato e pronto da copiare e incollare:
-
 PRIVACY POLICY
 Last updated July 24, 2026
 
